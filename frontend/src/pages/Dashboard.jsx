@@ -300,7 +300,7 @@ const handleDuplicateRoutine = async () => {
               className="mt-2 w-full rounded-lg border-soft bg-transparent px-3 py-2 text-sm text-main focus:outline-none"
             >
               {DAYS_OF_WEEK.map((day) => (
-                <option key={day} value={day}>
+                <option key={day} value={day} className="text-black">
                   {day}
                 </option>
               ))}

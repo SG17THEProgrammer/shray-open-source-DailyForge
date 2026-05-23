@@ -166,7 +166,7 @@ const handleLogoutClick = () => {
                       "px-4 py-2 rounded-xl text-sm font-medium transition-all duration-200 flex items-center gap-2",
                       isActive
                         ? "bg-[#d0f6e3] text-[#3b8ea0] shadow-sm"
-                        : "text-[#4eb7b3] hover:bg-[#d0f6e3]/50 hover:text-[#3b8ea0]"
+                        : "text-[#4eb7b3] hover:bg-[#4E8D9C]/50 hover:text-[#56B6C6]"
                     )
                   }
                 >
